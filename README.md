@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Shah Nashit
 
-<!--
-**ShahNashit/ShahNashit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student focused on Data Analytics, Time Series Analysis, and Cybersecurity.
 
-Here are some ideas to get you started:
+## Skills
+Python • Pandas • NumPy • Streamlit • SQL • Linux • Git • Basic Network Security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+Data Science • Security Analytics • Threat Detection • Machine Learning
+
+## Projects
+- Groundwater Analytics Dashboard
+- Time-Series Forecasting Models
+- Log Monitoring & Security Analysis Tools (coming soon)
